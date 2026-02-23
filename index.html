@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CraftStudio — Agência Digital</title>
+  <meta name="description"
+    content="CraftStudio é uma agência de design dinâmica e inovadora que dá vida a ideias criativas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+  <link rel="shortcut icon" href="/public/images/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="header__logo">
+        <img src="./public/images/logo-craftstudio.webp" alt="Logo CraftStudio" width="100" height="100">
+      </a>
+      <nav class="header__nav" id="nav">
+        <ul class="header__links">
+          <li><a href="#hero" class="header__link active">Início</a></li>
+          <li><a href="#services" class="header__link">Serviços</a></li>
+          <li><a href="#process" class="header__link">Processo</a></li>
+          <li><a href="#portfolio" class="header__link">Portfólio</a></li>
+          <li><a href="#testimonials" class="header__link">Depoimentos</a></li>
+        </ul>
+      </nav>
+      <a href="#cta" class="btn btn--accent header__cta">Fale Conosco</a>
+      <button class="header__burger" id="burger" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <video autoplay loop muted playsinline class="hero__bg-video">
+      <source src="/images/background-hero-desktop.mp4" type="video/mp4">
+    </video>
+    <div class="container hero__inner">
+      <h1 class="hero__logo-image">
+        <img src="/images/craftstudio.webp" alt="Logo CraftStudio">
+      </h1>
+      <p class="hero__desc">
+        CraftStudio é uma agência de design dinâmica e inovadora que dá vida a ideias criativas. Trabalhamos
+        com uma ampla gama de clientes para desenvolver soluções únicas e eficazes em branding, web design e design
+        gráfico.
+      </p>
+      <div class="hero__buttons">
+        <a href="mailto:contato@craftstudio.com.br" class="btn btn--accent">Solicite um Orçamento</a>
+        <a href="https://wa.me/5548996793223" class="btn btn--outline-light">Agende uma Conversa</a>
+      </div>
+
+      <div class="hero__deco hero__deco--plus1">+</div>
+      <div class="hero__deco hero__deco--plus2">+</div>
+    </div>
+  </section>
+
+  <section class="intro" id="intro">
+    <div class="container intro__inner">
+      <div class="intro__side-tag">
+        <span class="side-tag side-tag--accent">O QUE FAZEMOS</span>
+      </div>
+      <div class="intro__content">
+        <div class="intro__left">
+          <h2 class="intro__heading">
+            Pensadores digitais.<br />Pequenos estúdios criam<br />designs incríveis.
+          </h2>
+        </div>
+        <div class="intro__right">
+          <p class="intro__text">
+            Apesar de sermos uma equipe pequena, acreditamos que nosso tamanho nos dá uma vantagem, permitindo-nos ser
+            ágeis, adaptáveis e capazes de trabalhar de perto com nossos clientes para entregar designs verdadeiramente
+            incríveis. Somos uma equipe de designers, desenvolvedores e estrategistas apaixonados, dedicados a ajudar
+            nossos clientes a alcançarem o sucesso.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container">
+      <h2 class="section-title">
+        Nossos <span class="pill">Serviços</span>
+      </h2>
+
+      <div class="services__layout">
+        <div class="services__accordion">
+          <div class="services__item services__item--active" data-index="0">
+            <div class="services__item-header">
+              <span class="services__item-num">01</span>
+              <span class="services__item-name">Sites Pré-Fabricados</span>
+              <svg class="services__item-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7V17" />
+              </svg>
+            </div>
+            <p class="services__item-desc">Templates profissionais, personalizados com sua marca. Ideal para quem
+              precisa estar online rápido e com baixo custo.</p>
+          </div>
+          <div class="services__item" data-index="1">
+            <div class="services__item-header">
+              <span class="services__item-num">02</span>
+              <span class="services__item-name">Landing Pages</span>
+              <svg class="services__item-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7V17" />
+              </svg>
+            </div>
+            <p class="services__item-desc">Páginas focadas em conversão para campanhas, captação de leads e lançamentos.
+            </p>
+          </div>
+          <div class="services__item" data-index="2">
+            <div class="services__item-header">
+              <span class="services__item-num">03</span>
+              <span class="services__item-name">Sites institucionais</span>
+              <svg class="services__item-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7V17" />
+              </svg>
+            </div>
+            <p class="services__item-desc">Apresente sua empresa com credibilidade: páginas sobre, serviços, equipe e
+              conteúdos.</p>
+          </div>
+          <div class="services__item" data-index="3">
+            <div class="services__item-header">
+              <span class="services__item-num">04</span>
+              <span class="services__item-name">E-commerce</span>
+              <svg class="services__item-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7V17" />
+              </svg>
+            </div>
+            <p class="services__item-desc">Lojas online completas, seguras e fáceis de gerenciar. Ideal para quem quer
+              vender sem dor de cabeça.</p>
+          </div>
+        </div>
+
+        <div class="services__right">
+          <div class="services__image-placeholder">
+            <img src="/images/hero.png" alt="Trabalho em destaque" />
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="process" id="process">
+    <div class="container">
+      <div class="process__header">
+        <div class="process__side-tag">
+          <span class="side-tag">COMO FUNCIONA</span>
+        </div>
+        <h2 class="section-title section-title--light section-title--left">
+          Como Nosso Processo<br />de Design <span class="pill">Funciona</span>
+        </h2>
+      </div>
+
+      <div class="process__grid">
+        <div class="process__card reveal">
+          <div class="process__card-top">
+            <span class="process__number">01</span>
+            <h3 class="process__card-title">Briefing & estratégia</h3>
+            <p class="process__card-desc">Conversamos sobre seu negócio, público e objetivos.
+              Proposta com escopo e recomendações.</p>
+          </div>
+        </div>
+
+        <div class="process__card reveal">
+          <div class="process__card-top">
+            <span class="process__number">02</span>
+            <h3 class="process__card-title">Protótipação & aprovação</h3>
+            <p class="process__card-desc">Criamos a estrutura visual e navegação (wireframe e mockup).
+              Você aprova antes do desenvolvimento.</p>
+          </div>
+        </div>
+
+        <div class="process__card reveal">
+          <div class="process__card-top">
+            <span class="process__number">03</span>
+            <h3 class="process__card-title">Desenvolvimento & testes</h3>
+            <p class="process__card-desc">Construímos o site, configuramos integrações e testamos em dispositivos reais.
+            </p>
+          </div>
+        </div>
+
+        <div class="process__card reveal">
+          <div class="process__card-top">
+            <span class="process__number">04</span>
+            <h3 class="process__card-title">Lançamento & suporte</h3>
+            <p class="process__card-desc">Publicamos, cuidamos da otimização inicial e deixamos você com um manual
+              rápido.
+              Oferecemos suporte pós-entrega conforme o plano.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <div class="portfolio__header">
+        <div class="portfolio__side-tag">
+          <span class="side-tag side-tag--accent">PORTFÓLIO</span>
+        </div>
+        <h2 class="section-title section-title--left">
+          Veja nossos cases e <span class="pill">resultados reais</span>
+        </h2>
+        <!-- oculto por enquanto -->
+        <!-- <a href="#" class="btn btn--outline portfolio__see-more">Ver Mais</a> -->
+      </div>
+
+      <div class="portfolio__grid">
+        <div class="portfolio__card portfolio__card--large">
+          <img src="/images/hero.png" alt="Coca — Landing Page para Startup de Tecnologia" />
+          <div class="portfolio__card-overlay">
+            <div class="portfolio__card-info">
+              <h3>Coca — Landing Page para Startup de Tecnologia</h3>
+              <div class="portfolio__tags">
+                <span>Pesquisa UX</span>
+                <span>Wireframe</span>
+                <span>Design Visual</span>
+              </div>
+            </div>
+            <button class="portfolio__card-arrow" aria-label="Ver projeto">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7V17" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="portfolio__card">
+          <img src="/images/portfolio-1.png" alt="Flavor — Landing Page para Restaurante" />
+          <div class="portfolio__card-overlay">
+            <div class="portfolio__card-info">
+              <h3>Flavor — Landing Page para Restaurante</h3>
+              <div class="portfolio__tags">
+                <span>Branding</span>
+                <span>Web Design</span>
+              </div>
+            </div>
+            <button class="portfolio__card-arrow" aria-label="Ver projeto">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7V17" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="portfolio__card">
+          <img src="/images/portfolio-3.png" alt="Nexus — Identidade Visual" />
+          <div class="portfolio__card-overlay">
+            <div class="portfolio__card-info">
+              <h3>Nexus — Identidade Visual</h3>
+              <div class="portfolio__tags">
+                <span>Branding</span>
+                <span>Logo</span>
+              </div>
+            </div>
+            <button class="portfolio__card-arrow" aria-label="Ver projeto">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7V17" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="testimonials__header">
+        <div class="testimonials__side-tag">
+          <span class="side-tag">DEPOIMENTOS</span>
+        </div>
+        <h2 class="section-title section-title--light section-title--left">
+          O que clientes dizem sobre o nosso trabalho.<br> <span class="pill">Confiança que gera novos negócios.</span>
+        </h2>
+      </div>
+
+      <div class="testimonials__grid">
+        <div class="testimonials__card reveal">
+          <div class="testimonials__quote-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="var(--accent)">
+              <path
+                d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+            </svg>
+          </div>
+          <p class="testimonials__text">
+            "Trabalhar com a Katalyst Studio foi uma experiência incrível. A equipe deles trouxe perspectivas frescas e
+            soluções inovadoras que transformaram completamente a identidade da nossa marca."
+          </p>
+          <div class="testimonials__author">
+            <div class="testimonials__avatar">AB</div>
+            <div>
+              <h4 class="testimonials__name">Alan Baker</h4>
+              <p class="testimonials__role">CEO, TechVision Inc.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonials__card reveal">
+          <div class="testimonials__quote-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="var(--accent)">
+              <path
+                d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+            </svg>
+          </div>
+          <p class="testimonials__text">
+            "Do início ao fim, trabalhar com a Katalyst foi uma experiência perfeita. Eles entenderam nossa visão
+            perfeitamente e entregaram além das expectativas. Altamente recomendado!"
+          </p>
+          <div class="testimonials__author">
+            <div class="testimonials__avatar">TW</div>
+            <div>
+              <h4 class="testimonials__name">Theresa Webb</h4>
+              <p class="testimonials__role">Diretora de Marketing, Nexus</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonials__card reveal">
+          <div class="testimonials__quote-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="var(--accent)">
+              <path
+                d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+            </svg>
+          </div>
+          <p class="testimonials__text">
+            "A equipe da Katalyst Studio foi além para entregar um produto que não apenas atendeu, mas superou nossas
+            expectativas. A criatividade e o profissionalismo deles são incomparáveis."
+          </p>
+          <div class="testimonials__author">
+            <div class="testimonials__avatar">JD</div>
+            <div>
+              <h4 class="testimonials__name">James Davidson</h4>
+              <p class="testimonials__role">Fundador, Startify</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section" id="cta">
+    <div class="marquee">
+      <div class="marquee__track">
+        <span class="marquee__item">Inovar <span class="marquee__star">✦</span></span>
+        <span class="marquee__item">Inspirar <span class="marquee__star">✦</span></span>
+        <span class="marquee__item">Criar <span class="marquee__star">✦</span></span>
+        <span class="marquee__item">Inovar <span class="marquee__star">✦</span></span>
+        <span class="marquee__item">Inspirar <span class="marquee__star">✦</span></span>
+        <span class="marquee__item">Criar <span class="marquee__star">✦</span></span>
+        <span class="marquee__item">Inovar <span class="marquee__star">✦</span></span>
+        <span class="marquee__item">Inspirar <span class="marquee__star">✦</span></span>
+        <span class="marquee__item">Criar <span class="marquee__star">✦</span></span>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="cta-box">
+        <div class="cta-box__content">
+          <h2 class="cta-box__title">Pronto para tirar sua ideia do papel?
+          </h2>
+          <p class="cta-box__desc">Deixe-nos ajudar a dar vida à sua visão com nossa equipe.</p>
+          <div class="cta-box__buttons">
+            <a href="mailto:contato@craftstudio.com.br" class="btn btn--dark">Solicite um Orçamento</a>
+            <a href="https://wa.me/5548996793223" class="btn btn--outline-light">Agende uma Conversa</a>
+          </div>
+        </div>
+        <div class="cta-box__image">
+          <img src="/images/hero.png" alt="CTA" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="chat-widget" id="chat-widget">
+    <div class="chat-widget__header">
+      <div class="chat-widget__title">
+        <span class="chat-widget__status"></span>
+        Chat Suporte
+      </div>
+      <button class="chat-widget__close" id="chat-close" aria-label="Fechar chat">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+    <div class="chat-widget__body" id="chat-body">
+      <div class="chat-message chat-message--received">
+        <p>Olá! 👋<br>Como podemos ajudar você hoje? Selecione uma opção abaixo:</p>
+        <span class="chat-message__time">Agora</span>
+      </div>
+      <div class="chat-options">
+        <button class="chat-option-btn" data-wp="Olá! Gostaria de falar sobre sites pré-fabricados com CRM.">Gostaria de
+          falar sobre sites pré-fabricados com CRM</button>
+        <button class="chat-option-btn" data-wp="Olá! Gostaria de falar sobre site personalizado.">Site
+          personalizado</button>
+        <button class="chat-option-btn" data-wp="Olá! Gostaria de falar sobre e-commerce (loja virtual).">E-commerce
+          (loja virtual)</button>
+        <button class="chat-option-btn" data-wp="Olá! Tenho algumas dúvidas.">Dúvidas</button>
+      </div>
+    </div>
+  </div>
+
+  <button class="chat-toggle" id="chat-toggle" aria-label="Abrir chat">
+    <svg class="chat-toggle__icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2">
+      <path
+        d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+    </svg>
+  </button>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#" class="footer__logo">
+            <img src="/images/craftstudio.webp" alt="Logo CraftStudio" style="max-width: 144px;">
+          </a>
+          <div class="footer__socials">
+            <a href="#" class="footer__social" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+            <a href="#" class="footer__social" aria-label="Twitter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+            </a>
+            <a href="#" class="footer__social" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </a>
+          </div>
+          <div class="footer__line"></div>
+          <p class="footer__copyright">&copy; 2026 CraftStudio. Todos os direitos reservados.</p>
+        </div>
+      </div>
+  </footer>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
