@@ -1,3 +1,8 @@
+import { inject } from '@vercel/analytics';
+
+// Initialize Vercel Analytics
+inject();
+
 // ===== Mobile Menu Toggle =====
 const burger = document.getElementById('burger');
 const nav = document.getElementById('nav');
